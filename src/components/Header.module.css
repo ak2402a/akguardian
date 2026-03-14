@@ -1,0 +1,110 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 52px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-shrink: 0;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--text);
+}
+
+.accent {
+  color: var(--green);
+}
+
+.powered {
+  font-size: 10px;
+  color: var(--text-faint);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.statPending  { color: var(--warning); }
+.statAccepted { color: var(--success); }
+.statRejected { color: var(--danger); }
+
+.tabs {
+  display: flex;
+  border: 1px solid var(--border-strong);
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  padding: 5px 14px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s;
+}
+
+.tab:hover { background: var(--bg-hover); color: var(--text); }
+
+.tabActive {
+  background: var(--bg-raised);
+  color: var(--green);
+}
+
+.btnPrimary {
+  background: var(--green);
+  color: #000;
+  border: none;
+  padding: 7px 18px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.12s;
+  border-radius: var(--radius);
+}
+
+.btnPrimary:hover { opacity: 0.85; }
+
+.btnSecondary {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border-strong);
+  padding: 6px 14px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.12s, border-color 0.12s;
+  border-radius: var(--radius);
+}
+
+.btnSecondary:hover { color: var(--text); border-color: var(--text-muted); }

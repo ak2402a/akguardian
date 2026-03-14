@@ -1,0 +1,136 @@
+.card {
+  border-bottom: 1px solid var(--border);
+  padding: 18px 20px;
+  transition: background 0.1s;
+}
+
+.card:hover { background: var(--bg-surface); }
+
+.card.accepted { background: rgba(102, 204, 51, 0.04); }
+.card.rejected  { background: rgba(255, 68, 68, 0.04); opacity: 0.6; }
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.sev {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  border: 1px solid;
+  padding: 2px 8px;
+  font-weight: 500;
+}
+
+.vulnType {
+  font-size: 12px;
+  color: var(--text);
+  font-weight: 400;
+}
+
+.lineRef {
+  margin-left: auto;
+  font-size: 10px;
+  font-family: var(--mono);
+  color: var(--text-faint);
+}
+
+.desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.diffRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.diffBlock { display: flex; flex-direction: column; gap: 4px; }
+
+.diffLabel {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: var(--text-faint);
+}
+
+.pre {
+  margin: 0;
+  padding: 10px 12px;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  border: 1px solid;
+  border-left-width: 3px;
+}
+
+.preDanger {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: #ff8888;
+}
+
+.preSuccess {
+  background: var(--success-bg);
+  border-color: var(--success);
+  color: #99ee66;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.acceptBtn, .rejectBtn {
+  flex: 1;
+  padding: 8px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  border-radius: var(--radius);
+  transition: opacity 0.1s;
+  font-weight: 400;
+}
+
+.acceptBtn {
+  background: var(--success-bg);
+  border: 1px solid var(--success);
+  color: var(--success);
+}
+
+.rejectBtn {
+  background: var(--danger-bg);
+  border: 1px solid var(--danger);
+  color: var(--danger);
+}
+
+.acceptBtn:hover, .rejectBtn:hover { opacity: 0.7; }
+
+.decided {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.acceptedLabel { font-size: 12px; color: var(--success); }
+.rejectedLabel  { font-size: 12px; color: var(--danger); }
+
+.undoBtn {
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  padding: 4px 12px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+
+.undoBtn:hover { color: var(--text); border-color: var(--text-muted); }
